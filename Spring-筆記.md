@@ -16,3 +16,6 @@ Spring 專案初始化產生網站
 
 https://start.spring.io/
 
+1. Download Gradle 的話 注意import to exclipse 要以Gradle專案import
+
+
