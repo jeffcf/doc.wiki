@@ -27,5 +27,7 @@ pom.xml  要加
 		    <version>1.2.3</version>
 		</dependency>
 
+***
 
-
+## ## lombok 快速開發的工具 get/set ter
+http://samchu.logdown.com/posts/263121-develop-faster-gadgets-lombok
