@@ -16,6 +16,16 @@ Spring 專案初始化產生網站
 
 https://start.spring.io/
 
-1. Download Gradle 的話 注意import to exclipse 要以Gradle專案import
+1. Download Gradle 專案
+注意import to exclipse 要以Gradle專案import
+
+2. Download Maven 專案
+pom.xml  要加
+		<dependency>
+		    <groupId>ch.qos.logback</groupId>
+		    <artifactId>logback-core</artifactId>
+		    <version>1.2.3</version>
+		</dependency>
+
 
 
