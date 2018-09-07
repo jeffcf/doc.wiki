@@ -23,3 +23,33 @@ http://www.wisedream.net/2016/04/08/programming/ways-to-protect-url/
 
 https://my.oschina.net/adwangxiao/blog/728006
 https://dotblogs.com.tw/joumingt/2009/07/09/9271
+
+***
+
+傳輸內容加密  SSL TLS (防止竊錄)
+資料加密 (非明碼)
+防止竄改
+確認來源
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
