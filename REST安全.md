@@ -4,8 +4,10 @@
 
 
 ***
-
+JavaScript加密库Crypto-JS的使用
 crypto-js
+https://my.oschina.net/jack230230/blog/69826
+
 
 
 urlstring --> 加密 (ajax )
