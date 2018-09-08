@@ -12,3 +12,6 @@ https://cread.jd.com/read/startRead.action?bookId=30420927&readType=1
 
 Spring Boot的自动化配置原理 | 文末送书
 https://juejin.im/entry/5af8e7e5518825429c59527f
+
+深入淺出 spring 2.x 線上版
+https://cread.jd.com/read/startRead.action?bookId=30420927&readType=1
