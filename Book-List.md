@@ -5,8 +5,10 @@ https://github.com/waylau/spring-boot-enterprise-application-development
 
 Spring Boot 开发实战
 
-Spring Boot 2.0企业级应用开发实战   柳伟卫 
 
-深入实践Spring Boot 陈韶健 
+深入实践Spring Boot 陈韶健  (已經下載)
 
 https://cread.jd.com/read/startRead.action?bookId=30420927&readType=1
+
+Spring Boot的自动化配置原理 | 文末送书
+https://juejin.im/entry/5af8e7e5518825429c59527f
