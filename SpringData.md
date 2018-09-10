@@ -21,3 +21,7 @@ http://www.bianmaren.com/article/content/201809/4/5.htm
 範例程式
 https://github.com/zhangzhenhuajack/spring-data-jpa-guide 
 
+http://www.open-open.com/doc/view/6de5e7a093454ce797e752981f759432
+https://www.bilibili.com/video/av21083608/
+http://ke.jikexueyuan.com/xilie/114?huodong=shequn_0530
+
