@@ -17,3 +17,7 @@ https://www.imuo.com/a/451e3f321f2bc2a0d7502aa391bea8fe3b61a6c27ba1724a3f830bd90
 ***
 SpringData 入門到精通 文章版
 http://www.bianmaren.com/article/content/201809/4/5.htm
+
+範例程式
+https://github.com/zhangzhenhuajack/spring-data-jpa-guide 
+
