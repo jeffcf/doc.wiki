@@ -9,3 +9,6 @@ https://hk.saowen.com/a/ca2768b93dfe7bf4eb5fcd917763d34fa93398f9b5eb1a0f709781ef
 https://linesh.gitbooks.io/spring-mvc-documentation-linesh-translation/content/publish/21-2/the-dispatcher-servlet.html
 
 
+***
+
+http://7x2wh6.com1.z0.glb.clouddn.com/SpringMVC-arch3.png
