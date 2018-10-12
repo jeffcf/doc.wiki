@@ -2,7 +2,7 @@
 
 1. 網銀/行銀現況
    ※ 網銀 jsp + HiStrut (spring 1.x) + WAS  
-   ※ 行銀 Native APP + http Java Servlet (json resp) 
+   ※ 行銀 Native APP + workLight + http Java Servlet (json resp) 
    ※ 外部系統  ESB (IBM SNA )
 
 2. 未來變數
