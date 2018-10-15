@@ -2,32 +2,41 @@
 
 1. 網銀/行銀現況
    ※ 網銀 jsp + HiStrut (spring 1.x) + WAS  
-   ※ 行銀 Native APP + workLight + http Java Servlet (json resp) 
+   ※ 行銀 Native APP + workLight + http Java Servlet ( get json resp) 
+   ※ 各系統管理介面
    ※ 外部系統  ESB (IBM SNA )
 
 2. 未來變數
    ※ 核心帳戶系統 DownSizing，業務功能下放open，電文系統更換 (行網銀承擔更多的功能)
 
 3. 問題
-   ※ 技術面人力無法共用 (行網銀架構不同，兩套系統 技術差異)
-   ※ 功能重複開發 
+   ※ 技術面人力利用率低 (行網銀架構不同，兩套系統前後端大部分不同)
+   ※ Biz 功能重複開發, 共用Library 重複開發
+   ※ 
    ※ 單體系統 Deploy 影響範圍大，要侷影響範圍 (改一個功能，編譯整個系統，整個系統要下上，系統關閉)
+   ※ 每做一個新專案就產生一套新的技術跟管理介面 (解耦合，有系統性的介面 堆疊)
 
-3. 目標
-   ※ 大平台統一架構 (前後端 分離，除 前端使用不同技術外，中/後臺技術架構統一，相同WEB系統統一技術架構)
+3. TODO
+   ※ 大平台統一架構，但系統保有可獨立拆分獨立彈性介面之可能。 (相同技術，反之阻礙創新。技術相同提高用用生產力，反之耦合性增加 )
+   ※ 前端UI Layer使用不同技術外，前後端 分離，中/後臺技術架構統一。WEB 技術架構選定。
+   ※ Biz層 共用於 MicroService。
+   ※ Common 極少變化的共用Library規劃。(初始共用，於後版本各自演化) 
    ※ CI/DI 自動化 
-   ※ LOG 可追蹤串聯性，可除錯性 (Splunk)。
-   ※ 稽核法規遵循 
-      交易紀錄、操作紀錄、授權
-      安控
-   ※ 效能監控
-   ※ 程式DOC (swagger)
-   ※ 效能監控
 
+3. TODO
+   ※ SpringCloud
+      。Netflix 開源
+      。Spring (目前Java Framework共主)
 
-4. XX
-   ※ 服務分析設計
-   ※ 系統設計細膩度 Library規劃
+   ※ Web 前端UI Framework (選擇合用 期間內適合的框架)
+      。angular (gooogle, 目前相對使用率高), VueJs (輕量), react (FB)
+      。TypeScript
+      。BootStrap, jQuery
+   ※ 程式 API DOC (swagger)
+   ※ AUTH (oath2), JWTu.
+   ※ Session , Cahce Redis
+   ※ Restful (FeignClient Protobuf proto响应时间比feign用jackson2大概提升10%，但CPU等资源使用明显降低), gPRC  
+   ※ consul来替换eureka (2.0 2018 不在延續)
 
 
 
