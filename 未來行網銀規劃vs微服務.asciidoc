@@ -1,27 +1,43 @@
-0. 行/網銀資訊架構規劃
+0. 範圍
+行動、網路銀行其相關前中後端系規劃
 
-1. 網銀/行銀現況
-   ※ 網銀 jsp + HiStrut (spring 1.x) + WAS  
+1. 網銀/行銀現型技術
+   ※ 網銀 jsp + HiStrut (spring 1.x) + WAS + Oracle
    ※ 行銀 Native APP + workLight + http Java Servlet ( get json resp) 
-   ※ 各系統管理介面
-   ※ 外部系統  ESB (IBM SNA )
+   ※ 各系統之系統/業務管理平台
+   ※ 外部系統  ESB、核心帳務、QRP、安控、、、、
 
 2. 未來變數
    ※ 核心帳戶系統 DownSizing，業務功能下放open，電文系統更換 (行網銀承擔更多的功能)
 
-3. 問題
+3. 面臨問題/希望改善
    ※ 技術面人力利用率低 (行網銀架構不同，兩套系統前後端大部分不同)
-   ※ Biz 功能重複開發, 共用Library 重複開發
-   ※ 
+   ※ Biz 功能重複開發 (轉帳、買基金、、、)
+   ※ 共用Library 重複開發 (CommonUtil、BizUtil)
    ※ 單體系統 Deploy 影響範圍大，要侷影響範圍 (改一個功能，編譯整個系統，整個系統要下上，系統關閉)
-   ※ 每做一個新專案就產生一套新的技術跟管理介面 (解耦合，有系統性的介面 堆疊)
+   ※ 每做一個新專案就產生一套新的技術
+   ※ 每做一個新專案就產生一套新的管理介面 
 
-3. TODO
-   ※ 大平台統一架構，但系統保有可獨立拆分獨立彈性介面之可能。 (相同技術，反之阻礙創新。技術相同提高用用生產力，反之耦合性增加 )
-   ※ 前端UI Layer使用不同技術外，前後端 分離，中/後臺技術架構統一。WEB 技術架構選定。
-   ※ Biz層 共用於 MicroService。
+3. 兩難
+   ※ 系統共用造成緊耦合 (共用Biz Service, 為網銀改Biz, 行銀也要測試)
+   ※ 技術共用，妨礙使用新技術的使用
+   ※ 分久必合、合久必分
+
+3. TOD
+   就可見的未來、規劃可預期、依照Domain特性，配置適合有彈性的方向 
+   ※ 行動/網路銀行的本質
+      漂亮的外殼 (重視與User的使用者互動，換皮)
+      無業務流程的主導權 
+      業務商業邏輯相對固定不變、新種業務有限 (轉帳、投資、、依賴於核心系統的業務)
+
+   ※ 單體系統循序解構拆解 (微服物的設計概念)
+   ※ 大平台統一架構 (分久必合)
+      前端Device UI Layer 技術變化快速 (獨立演化 swift, kotlin, web angular vue react)
+      中台API,後臺台管理系統，技術架構統一。(變化相對少)
+   ※ Biz層 適度共用於 MicroService。
    ※ Common 極少變化的共用Library規劃。(初始共用，於後版本各自演化) 
    ※ CI/DI 自動化 
+   ※ Doc
 
 3. TODO
    ※ SpringCloud
@@ -33,7 +49,7 @@
       。TypeScript
       。BootStrap, jQuery
    ※ 程式 API DOC (swagger)
-   ※ AUTH (oath2), JWTu.
+   ※ AUTH (oath2), JWT
    ※ Session , Cahce Redis
    ※ Restful (FeignClient Protobuf proto响应时间比feign用jackson2大概提升10%，但CPU等资源使用明显降低), gPRC  
    ※ consul来替换eureka (2.0 2018 不在延續)
