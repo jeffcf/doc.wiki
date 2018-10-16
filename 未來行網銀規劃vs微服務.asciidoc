@@ -34,8 +34,9 @@
    ※ 大平台統一架構 (分久必合)
       前端Device UI Layer 技術變化快速 (獨立演化 swift, kotlin, web angular vue react)
       中台API,後臺台管理系統，技術架構統一。(變化相對少)
+   ※ 管理系統/行員管理系統整併、單一入口、切分子系統，相同風格、資源共享。
    ※ Biz層 適度共用於 MicroService。
-   ※ Common 極少變化的共用Library規劃。(初始共用，於後版本各自演化) 
+   ※ Common 極少變化的共用Utils, Library服務規劃。(初始共用，於後版本各自演化) 
    ※ CI/DI 自動化 
    ※ Doc
 
