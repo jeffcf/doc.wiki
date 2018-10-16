@@ -50,6 +50,8 @@
       。TypeScript
       。BootStrap (RWD), jQuery
    ※ 程式 API DOC (swagger)
+   ※ Code Review (寫作/註解)
+   ※ 名詞字典
    ※ AUTH (JWT, oath2)
    ※ Session , Cahce Redis
    ※ Restful, json-rpc, gPRC (FeignClient Protobuf proto响应时间比feign用jackson2大概提升10%，但CPU等资源使用明显降低)
