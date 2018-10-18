@@ -59,8 +59,10 @@
 
 
 4. TODO
-  以 XX 專案，起案，要求以討論結果之架構，進行設計開發。
-  Mobile Channel + 後臺維護系統Channel。
+  1. 以 XX 專案，起案，要求以討論結果之架構，進行設計開發。
+     Mobile Channel + 後臺維護系統 Web Channel。
+  2. 現行半套微服務切割方式，置換到Docker的規劃。
+  3. Docker導入後，微服務切割方式 不同。
 
 
 
