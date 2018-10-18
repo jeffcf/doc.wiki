@@ -39,8 +39,8 @@
 
 3. 技術面
    ※ SpringCloud
-      。Netflix 開源
       。Spring (目前Java Framework共主)
+      。Netflix 開源
    ※ 前後端分離
    ※ Web 前端UI Framework (選擇規劃期間，內適合的框架)
       。angular (gooogle, 目前相對使用率高), VueJs (輕量), react (FB)
