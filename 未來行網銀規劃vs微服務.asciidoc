@@ -1,22 +1,22 @@
 0. 範圍
-   行動、網路銀行其相關前中後端系統規劃
+   行動、網路銀行其相關前中後端系統 與 微服務漸進導入
 
 1. 網銀/行銀現型技術
    ※ 網銀 jsp + HiStrut (spring 1.x) + WAS + Oracle
-   ※ 行銀 Native APP + workLight + http Java Servlet ( get json resp) 
+   ※ 行銀 Native APP + http Java Servlet ( get json resp) 
    ※ 各系統之系統/業務管理平台
-   ※ 外部系統  ESB、核心帳務、QRP、安控、、、、
+   ※ 外部系統  ESB、核心帳務、QRP、安控、推播、MOTP、、
 
 2. 未來變數
    ※ 核心帳戶系統 DownSizing，業務功能下放open，電文系統更換 (行網銀承擔更多的功能)
 
 3. 面臨問題/希望改善
-   ※ 技術面人力利用率低 (行網銀架構不同，兩套系統前後端大部分不同), 技術共享
+   ※ 技術面人力利用率低 (行網銀架構不同，兩套系統前後端大部分不同), 如何增進技術共享
    ※ Biz 功能重複開發 (轉帳、買基金、、、)
    ※ 共用Library 重複開發 (CommonUtil、BizUtil)
    ※ 單體系統 Deploy 影響範圍大，要侷影響範圍 (改一個功能，編譯整個系統，整個系統要下上，系統關閉)
-   ※ 每做一個新專案就產生一套新的技術
-   ※ 每做一個新專案就產生一套新的管理介面 
+   ※ 每做一個新專案就產生一套新的技術、新的管理介面
+
 
 3. 兩難
    ※ 系統共用造成緊耦合 (共用Biz Service, 為網銀改Biz, 行銀也要測試)
@@ -28,7 +28,6 @@
    ※ 行動/網路銀行的本質
       漂亮的外殼 (重視與User的使用者互動，換皮)
       無業務的主導權 
-      業務商業邏輯相對固定不變、新種業務有限 (轉帳、投資、、依賴於核心系統，公司業務)
 
    ※ 單體系統循序解構拆解 (微服物的設計概念)
    ※ 大平台統一架構 (分久必合)
@@ -55,7 +54,14 @@
    ※ AUTH (JWT, oath2)
    ※ Session , Cahce Redis
    ※ Restful, json-rpc, gPRC (FeignClient Protobuf proto响应时间比feign用jackson2大概提升10%，但CPU等资源使用明显降低)
-   ※ consul来替换eureka (2.0 2018 不在延續)
+   ※ consul来替换eureka (2.0 2018 宣告 不在延續)
+   ※ slueth service追蹤串接
+
+
+4. TODO
+  以 XX 專案，起案，要求以討論結果之架構，進行設計開發。
+  Mobile Channel + 後臺維護系統Channel。
+
 
 
 
