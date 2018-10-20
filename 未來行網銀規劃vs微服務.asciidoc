@@ -69,7 +69,7 @@
 3. 
 
 -------------------------------------------------------------
-※ 建立各領域的導師 (兩人一組)
+※ 建立各技術領域的導師 (分組)
 1. 前端WEB (Angular, TypeScript, Bootstrap, 相關套件)
 2. 前端Native (IOS, Android)
 3. 中後台 Spring / Spring Cloud
