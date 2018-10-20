@@ -62,9 +62,29 @@
   2. 現行半套微服務切割方式，置換到Docker的規劃。
   3. Docker導入後，微服務切割方式 不同。
 
+-------------------------------------------------------------
+※ 清查所有系統、功能、限制
+1. 微服務+未來架構，在此架構中，實體配置、 I/O、通訊 (Cluter to 分散 Service instance)
+2. Channel 層設計、偏好、討論 (登入出、安控、Loggin、Session、Cache、Request/Response、Flow代辦、Performace Monitor、)
+3. 
+
+-------------------------------------------------------------
+※ 建立各領域的導師 (兩人一組)
+1. 前端WEB (Angular, TypeScript, Bootstrap, 相關套件)
+2. 前端Native (IOS, Android)
+3. 中後台 Spring / Spring Cloud
+4. 周邊系統介接 (DB, ESB, QRP, Splunk, FLOW, 安控, MQ)
+5. Docker, Docker管理 (ks8)
+
+學習、指導、設計、決策。
+
+-------------------------------------------------------------
 
 網銀
 IE9或更新版本。解析度1024x768
 Angular 5   ES6 JavaScript & TypeScript  
 http://www.hangge.com/blog/cache/detail_1692.html
+-------------------------------------------------------------
+
+
 
