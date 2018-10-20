@@ -1,5 +1,5 @@
 0. 範圍
-   行動、網路銀行其相關前中後端系統 與 微服務漸進式導入
+   行動、網路銀行 前中後台 未來架構規劃 與 微服務漸進式導入
 
 1. 網銀/行銀現型技術
    ※ 網銀 jsp + HiStrut (spring 1.x) + WAS + Oracle
@@ -63,5 +63,8 @@
   3. Docker導入後，微服務切割方式 不同。
 
 
-
+網銀
+IE9或更新版本。解析度1024x768
+Angular 5   ES6 JavaScript & TypeScript  
+http://www.hangge.com/blog/cache/detail_1692.html
 
