@@ -31,6 +31,7 @@
        1. OS, AP Server, MiddleWare, Hardware
        2. 技術面統合 Framework (透過系統解髃, 需可各自獨立、更換)
        3. 傳輸介面訂定 http, ws, json, xml, restful, rpc
+       4. 安控標準
      ※實務
 
 
