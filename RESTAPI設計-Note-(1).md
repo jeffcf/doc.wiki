@@ -19,6 +19,7 @@ https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki/REST-Resources
 https://www.curopayments.com/docs/api/?rest_Creditcard
 https://zhuanlan.zhihu.com/p/24776816
 https://www.bbsmax.com/R/RnJW74PYJq/
+https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1
 
 
 Models
