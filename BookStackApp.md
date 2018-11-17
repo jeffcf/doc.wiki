@@ -17,6 +17,9 @@ https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/
 https://dotblogs.com.tw/michaelchen/2015/01/06/centos_install_ssh
 
 
+从你描述的现象诊断，你的ssh服务侦听到 127.0.0.1上面了，请修改配置文件，使ssh服务侦听到0.0.0.0或者192.168.171.1
+ListenAddress 0.0.0.0    #监听所有ipv4地址,改动这个就行了么，，环境在家里，目前没法试?
+
 https://hk.saowen.com/a/25109030066ebf3adbe0fc4090d07465361386e6a297f6f26e754dae1c771c22
 https://stevenitlife.blogspot.com/2014/12/scientific-linux-telnet-ssh_21.html
 
