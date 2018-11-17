@@ -8,7 +8,10 @@ BookStackApp
 https://deviant.engineer/2017/02/bookstack-centos7/
 
 網卡
+三張網卡要裝
 http://jimc1682000.blogspot.com/2015/09/centos-7-virtualbox.html
+http://kanchengzxdfgcv.blogspot.com/2015/10/oracle-vm-virtualbox.html
+
 
 firewall
 https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/
