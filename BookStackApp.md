@@ -6,6 +6,10 @@
 https://askubuntu.com/questions/1048389/package-php7-2-mbstring-missing-in-ubuntu-18-04
 https://www.howtoing.com/how-to-install-bookstack-on-ubuntu-1604
 
+
+https://askubuntu.com/questions/1062160/package-php7-2-mbstring-unmet-dependencies-in-ubuntu-18-04
+
+
 https://downloads.mariadb.org/mariadb/repositories/#mirror=ossplanet&distro=Ubuntu&distro_release=bionic--ubuntu_bionic
 ==============================================================
 下載  ubuntu 18.04.1
