@@ -1,4 +1,42 @@
 
+---------------------------------------------------------------------------------------------------------
+1. 安裝 unbuntu 18
+---------------------------------------------------------------------------------------------------------
+2. 開啟 ssh
+---------------------------------------------------------------------------------------------------------
+3. my sql 5.7
+sudo apt install mysql-server
+
+sudo add-apt-repository universe
+sudo apt update
+
+mysql -u root -p
+----------------------
+
+
+bind_address = xxx.xxx.xxx.xxx
+6.重設 MySQL 的 root 密碼 ( 如果有需要的話 )
+sudo dpkg-reconfigure mysql-server-5.1
+
+
+
+-----------------------------------------------------------------------------------
+3. php
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:ondrej/php
+sudo apt update
+---------------------------------------------------------------------------------------------------------
+4. 安裝 BookStackApp
+wget https://raw.githubusercontent.com/BookStackApp/devops/master/scripts/installation-ubuntu-18.04.sh
+chmod a+x installation-ubuntu-18.04.sh
+sudo ./installation-ubuntu-18.04.sh
+----------------------------------------------
+
+---------------------------------------------------------------------------------------------------------
+
+
+
+
 1. 分組通訊  (team+)
 2. KM Doc (BookStackApp)
 3. 需要 版控的文件 (git)
