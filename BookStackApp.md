@@ -30,6 +30,10 @@ systemctl mysql
 sudo apt-get install software-properties-common
 sudo add-apt-repository ppa:ondrej/php
 sudo apt update
+
+4. libzip4  bookstackapp 會用到
+sudo add-apt-repository universe
+sudo apt update
 ---------------------------------------------------------------------------------------------------------
 4. 安裝 BookStackApp
 wget https://raw.githubusercontent.com/BookStackApp/devops/master/scripts/installation-ubuntu-18.04.sh
