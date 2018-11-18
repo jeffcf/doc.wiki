@@ -10,7 +10,7 @@ sudo apt install mysql-server
 sudo add-apt-repository universe
 sudo apt update
 
-mysql -u root -p
+sudo mysql -u root -p
 ----------------------
 
 
