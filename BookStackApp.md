@@ -3,6 +3,14 @@
 1. 安裝 unbuntu 18
 ---------------------------------------------------------------------------------------------------------
 2. 開啟 ssh
+https://sites.google.com/site/linuxcooltea/home/ubuntu-she-dingssh-yuan-duan-lian-xian-gong-neng
+
+sudo apt-get install openssh-server
+
+sudo nano /etc/ssh/sshd_config 
+開 port 22
+listenIp 0.0.0.0
+ sudo /etc/init.d/ssh  restart
 ---------------------------------------------------------------------------------------------------------
 3. my sql 5.7
 sudo apt install mysql-server
@@ -11,14 +19,11 @@ sudo add-apt-repository universe
 sudo apt update
 
 sudo mysql -u root -p
+
+https://www.howtoforge.com/tutorial/how-to-install-bookstack-on-ubuntu-1604/
+
+systemctl mysql
 ----------------------
-
-
-bind_address = xxx.xxx.xxx.xxx
-6.重設 MySQL 的 root 密碼 ( 如果有需要的話 )
-sudo dpkg-reconfigure mysql-server-5.1
-
-
 
 -----------------------------------------------------------------------------------
 3. php
