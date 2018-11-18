@@ -38,6 +38,14 @@ sudo apt update
 4. 安裝 BookStackApp
 wget https://raw.githubusercontent.com/BookStackApp/devops/master/scripts/installation-ubuntu-18.04.sh
 chmod a+x installation-ubuntu-18.04.sh
+
+改了
+DB_PASS="OOXX112233"
+mysql -u root -p "OOXX112233" --execute="CREATE DATABASE bookstack;"
+mysql -u root -p "OOXX112233" --execute="CREATE USER 'bookstack'@'localhost' IDENTIFIED BY '$DB_PASS';"
+mysql -u root -p "OOXX112233" --execute="GRANT ALL ON bookstack.* TO 'bookstack'@'localhost';FLUSH PRIVILEGES;"
+
+
 sudo ./installation-ubuntu-18.04.sh
 ----------------------------------------------
 
