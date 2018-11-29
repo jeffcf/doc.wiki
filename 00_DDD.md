@@ -3,4 +3,7 @@
 http://icodeit.org/2017/01/why-ddd-is-so-hard/
 
 
+http://icodeit.org/2017/08/from-sandwich-to-hexagon/
+
+
 https://github.com/zkavtaskin/Domain-Driven-Design-Example
