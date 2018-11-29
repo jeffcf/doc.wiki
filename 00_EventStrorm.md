@@ -15,9 +15,22 @@ https://www.itread01.com/articles/1475993125.html
 
 https://aha.odd-e.com/2016/blog/sessions/event-storming-workshop/
 
+http://insights.thoughtworkers.org/use-domain-events-in-microservices/
+
+
+
+
+https://github.com/phodal/stepping
+
 
 http://domainstorytelling.org/#dst-ddd
 
+https://github.com/mariuszgil/awesome-eventstorming
 
 
+https://www.weibo.com/1614282004/GF5cXBWCw
 
+Explore DDD 和 DDD Europe
+
+
+https://www.slideshare.net/arafkarsh/event-storming-and-saga
