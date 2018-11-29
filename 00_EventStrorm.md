@@ -34,3 +34,7 @@ Explore DDD 和 DDD Europe
 
 
 https://www.slideshare.net/arafkarsh/event-storming-and-saga
+
+
+https://working-software.github.io/working-software-best-practices/software_architecture/
+
