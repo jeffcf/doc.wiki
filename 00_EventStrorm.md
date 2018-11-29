@@ -38,3 +38,4 @@ https://www.slideshare.net/arafkarsh/event-storming-and-saga
 
 https://working-software.github.io/working-software-best-practices/software_architecture/
 
+https://blog.redelastic.com/corporate-arts-crafts-modelling-reactive-systems-with-event-storming-73c6236f5dd7
