@@ -1,3 +1,5 @@
+https://www.slideshare.net/ssusercab70d/ss-126545763?next_slideshow=1
+
 Event-Storming 工作坊：探索業務全景
 https://www.smwenku.com/a/5bc669b82b71775efd5b4d8a
 
