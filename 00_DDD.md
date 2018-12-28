@@ -1,5 +1,7 @@
 https://www.jianshu.com/p/724eb6bc8c41
 
+https://github.com/mariuszgil/awesome-eventstorming
+
 
 https://hk.saowen.com/a/fc03423975b0c17a3f1029c1565ef0fcfbc5c76ae7604aa9ffa569b9801723e4
 
