@@ -1,5 +1,5 @@
 https://www.jianshu.com/p/724eb6bc8c41
-
+https://github.com/ddd-by-examples/factory
 https://github.com/mariuszgil/awesome-eventstorming
 
 
