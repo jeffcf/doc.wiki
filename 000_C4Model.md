@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=rr9OUCC6h2M
+
 https://c4model.com/#Modelling
 
 https://leanpub.com/visualising-software-architecture/read
