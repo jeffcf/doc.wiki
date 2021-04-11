@@ -1,5 +1,7 @@
 https://c4model.com/#Modelling
 
+https://leanpub.com/visualising-software-architecture/read
+
 https://s3.amazonaws.com/static.codingthearchitecture.com/presentations/aotb2019-visualising-software-architecture-with-the-c4-model.pdf
 https://www.youtube.com/watch?v=Tf3eNaB-LGs
 https://www.youtube.com/watch?v=x2-rSnhpw0g
