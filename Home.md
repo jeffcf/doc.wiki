@@ -1,3 +1,5 @@
+https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fmeetup-join%2F19%3Ameeting_OGY5NWZmYzItMjYzMS00ZGM5LTlhMzgtN2NhNDM4MTBhMWVk%40thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%2522105b2061-b669-4b31-92ac-24d304d195dc%2522%252c%2522Oid%2522%253a%2522f8d9b4ce-57b9-4733-ae14-4555e67e3d5f%2522%257d%26anon%3Dtrue&type=meetup-join&deeplinkId=4d90f26a-2a0b-43fb-9758-ac36978ab61f&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true
+
 雲端進階系列(四)
 利用雲端來建立高效能,高可用性的重要應用服務
 2020/7/1
