@@ -1,3 +1,5 @@
+ https://forms.gle/iKFu6vxioJ2yHUkW7
+
 https://play.instruqt.com/hashicorp/invite/bqfcjn9gf2ch
 
 https://teams.microsoft.com/l/meetup-join/19%3ameeting_YmVkYjQyOTctYTRmZi00Yjg0LWE0ZjgtYzI2ODZlMTcyZmMw%40thread.v2/0?context=%7b%22Tid%22%3a%22105b2061-b669-4b31-92ac-24d304d195dc%22%2c%22Oid%22%3a%22f8d9b4ce-57b9-4733-ae14-4555e67e3d5f%22%7d
