@@ -1,3 +1,5 @@
+https://drive.google.com/file/d/1aIPkyLvqHqUfG49YGRvICj7p1A0N-6ST/view?usp=sharing
+
  https://forms.gle/iKFu6vxioJ2yHUkW7
 
 https://play.instruqt.com/hashicorp/invite/bqfcjn9gf2ch
