@@ -1,3 +1,40 @@
+各位主管,同仁 大家好
+以下為GCP 線上學習主流重點課程，可依自身專業或興趣閱覽；網站其餘未列於下之課程資源亦歡迎深入學習。
+待疫情趨緩，將會安排一系列進階課程，屆時會再調查要參加受訓人員名單。另外，因為行內無法開啟YouTube播放課程影片，請大家轉存到個人設備開啟線上學習喔~
+
+#歡迎轉寄給部內相關同仁
+
+>> 基礎核心架構
+建議大家由此課程開始學習
+https://cloudonair.withgoogle.com/events/taiwan-cloud-onboard-coreinfra-2020
+雲端與 Google Cloud Platform (GCP) 的現代基礎架構知識，內容將聚焦於 Google Compute Engine、Networking、Storage、App Engine、Kubernetes Engine 等服務。
+
+>> 大數據 & 機器學習
+https://cloudonair.withgoogle.com/events/taiwan-cloud-onboard-unleashdatapotential-2021
+探索無伺服器、容器、數據倉庫和機器學習等基礎雲端概念，並了解 Google Cloud 上的 Cloud SQL、Datalab、BigQuery、帶有 TensorFlow 的機器學習以及預構建的 ML 模型等工具，了解如何幫助挖掘數據價值。
+
+>> 數據倉儲與分析
+https://cloudonair.withgoogle.com/events/taiwan-cloud-onboard-unleashdatapotential-2021
+了解如何使用 BigQuery 建構現代化的數據倉庫——包含改善數據分析、加快查詢速度、自動化工作流程以及建構視覺化數據的 Best Practice。
+
+>> 使用 Google Kubernetes Engine 進行架構設計
+https://cloudonair.withgoogle.com/events/taiwan-cloud-onboard-architecturemodernization-2021
+探索 Google Kubernetes Engine (GKE) 的可能性，從群集 (cluster) 到大規模容器管理， 再帶出 GKE 如何與其他創新相結合出強大的功能，翻轉企業的架構設計。
+
+>> 使用 Anthos 進行混合架構部署
+https://cloudonair.withgoogle.com/events/taiwan-cloud-onboard-architecturemodernization-2021
+了解 Anthos 可以如何協助將現有的應用程式現代化、構建新應用程式並讓使之安全地運行於各地，以及達到在一個平台上管理多雲、雲地混合架構。
+
+
+
+================================================================================
+
+
+
+
+
+
+
 https://drive.google.com/file/d/1aIPkyLvqHqUfG49YGRvICj7p1A0N-6ST/view?usp=sharing
 
  https://forms.gle/iKFu6vxioJ2yHUkW7
