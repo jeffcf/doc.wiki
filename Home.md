@@ -1,3 +1,5 @@
+https://medium.com/intelligentmachines/istio-jwt-step-by-step-guide-for-micro-services-authentication-690b170348fc
+
 各位主管,同仁 大家好
 以下為GCP 線上學習主流重點課程，可依自身專業或興趣閱覽；網站其餘未列於下之課程資源亦歡迎深入學習。
 待疫情趨緩，將會安排一系列進階課程，屆時會再調查要參加受訓人員名單。另外，因為行內無法開啟YouTube播放課程影片，請大家轉存到個人設備開啟線上學習喔~
