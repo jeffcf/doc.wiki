@@ -1,0 +1,1 @@
+https://konghq.com/blog/kong-istio-setting-service-mesh-kubernetes-kiali-observability/
