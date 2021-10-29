@@ -1,3 +1,6 @@
+https://access.redhat.com/documentation/zh-cn/openshift_container_platform/4.8/pdf/service_mesh/openshift_container_platform-4.8-service_mesh-zh-cn.pdf
+
+
 https://medium.com/intelligentmachines/istio-jwt-step-by-step-guide-for-micro-services-authentication-690b170348fc
 
 各位主管,同仁 大家好
