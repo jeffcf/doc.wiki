@@ -1,3 +1,5 @@
+https://www.lixin.help/2021/06/09/K8S-Kong-Integration.html
+
 https://thegcpgurus.com/what-is-kubernetes-ingress-and-how-to-setup-ingress/
 
 https://www.kubernetes.org.cn/8239.html
