@@ -1,3 +1,5 @@
+https://thegcpgurus.com/what-is-kubernetes-ingress-and-how-to-setup-ingress/
+
 https://www.kubernetes.org.cn/8239.html
 
 https://www.itnotetk.com/2019/03/12/k8s%E5%AE%89%E8%A3%9Dkong-api%E5%8F%8A%E5%9C%96%E5%9E%8B%E5%8C%96%E7%AE%A1%E7%90%86%E4%BB%8B%E9%9D%A2/
