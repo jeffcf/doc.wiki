@@ -7,3 +7,5 @@ https://www.36kr.com/p/1720997183489
 
 https://developerexperience.io/practices/good-developer-experience
 
+https://tsh.io/blog/developer-experience/
+
