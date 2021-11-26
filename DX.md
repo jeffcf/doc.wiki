@@ -9,3 +9,6 @@ https://developerexperience.io/practices/good-developer-experience
 
 https://tsh.io/blog/developer-experience/
 
+
+https://www.thoughtworks.com/insights/blog/experience-design/approaches-for-a-better-developer-experience
+
