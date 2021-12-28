@@ -1,1 +1,0 @@
-http://www.leftso.com/blog/393.html
