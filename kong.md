@@ -1,3 +1,6 @@
+https://konghq.com/blog/kong-istio-setting-service-mesh-kubernetes-kiali-observability/
+
+
 https://www.lixin.help/2021/06/09/K8S-Kong-Integration.html
 
 https://thegcpgurus.com/what-is-kubernetes-ingress-and-how-to-setup-ingress/
