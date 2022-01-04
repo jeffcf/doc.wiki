@@ -1,0 +1,1 @@
+https://www.servicemesher.com/istio-handbook/practice/authorization-policy.html#%E6%8E%88%E6%9D%83%E7%AD%96%E7%95%A5%E7%9A%84%E5%8C%B9%E9%85%8D%E7%AE%97%E6%B3%95
