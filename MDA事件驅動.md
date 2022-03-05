@@ -1,5 +1,8 @@
 https://medium.com/peerone-technology-%E7%9A%AE%E5%81%B6%E7%8E%A9%E4%BA%92%E5%8B%95%E7%A7%91%E6%8A%80/%E5%9F%BA%E6%96%BC-event-driven-architecture-%E7%82%BA%E5%BE%AE%E6%9C%8D%E5%8B%99%E6%9E%B6%E6%A7%8B%E6%89%93%E9%80%A0-auth-service-a81aac364b21
 
+https://solace.com/resources/event-driven-architecture-toolkit?work_email=jeffcf%40gmail.com&first_name=%E5%BB%BA%E5%AF%8C&last_name=%E6%9B%BE&company_name=cathay%20bk&job_title=SA&country=Taiwan
+
+
 https://www.infoq.cn/article/9d7ek1uktohnyv3yqyfg
 
 https://xie.infoq.cn/article/1a96f7cd10a491ace56e87dbc
