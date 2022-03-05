@@ -13,3 +13,5 @@ https://www.gushiciku.cn/pl/pEZn/zh-tw
 https://www.youtube.com/watch?v=STKCRSUsyP0
 
 https://assets.confluent.io/m/3c05a1eaa11d258/original/20201028-WP-Event_Driven_Microservices.pdf?utm_medium=sem&utm_source=google&utm_campaign=ch.sem_br.nonbrand_tp.prs_tgt.technical-research_mt.mbm_rgn.apac_lng.eng_dv.all_con.event-driven-architecture&utm_term=%2Bevent+%2Bdriven+%2Barchitecture&placement=&device=c&creative=&gclid=CjwKCAiAjoeRBhAJEiwAYY3nDI3twQv_kSomZ4oKknpOud85CmssH8oxs6wlWns6vgjSjXDEcHMMyRoC-7oQAvD_BwE&_ga=2.44999780.1964172916.1646446887-479001647.1646446887&_gac=1.23225288.1646446918.CjwKCAiAjoeRBhAJEiwAYY3nDI3twQv_kSomZ4oKknpOud85CmssH8oxs6wlWns6vgjSjXDEcHMMyRoC-7oQAvD_BwE
+
+https://medium.com/trendyol-tech/event-driven-microservice-architecture-91f80ceaa21e
